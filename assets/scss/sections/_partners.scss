@@ -1,0 +1,21 @@
+.ck-partners {
+  padding: 0 0 100px;
+}
+
+.ck-partners__panel {
+  align-items: center;
+  background: var(--ck-panel);
+  border-radius: var(--ck-radius);
+  display: grid;
+  gap: 34px;
+  grid-template-columns: repeat(8, 1fr);
+  padding: 50px;
+}
+
+.ck-partners__logo {
+  filter: saturate(1.2);
+  height: 74px;
+  margin: auto;
+  object-fit: contain;
+  width: 96px;
+}

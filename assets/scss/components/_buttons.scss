@@ -1,0 +1,40 @@
+@use "../abstracts/mixins";
+
+.ck-button {
+  align-items: center;
+  border: 2px solid currentColor;
+  display: inline-flex;
+  gap: 15px;
+  justify-content: center;
+  padding: 17px 27px;
+
+  &__label {
+    font-family: var(--ck-font-display);
+    font-size: 16px;
+    letter-spacing: 2px;
+    line-height: 20px;
+    text-transform: uppercase;
+  }
+
+  &__icon {
+    @include mixins.arrow-icon;
+  }
+
+  &--light {
+    color: var(--ck-white);
+  }
+
+  &--lime {
+    color: var(--ck-lime);
+  }
+
+  &--blue {
+    color: var(--ck-blue);
+  }
+
+  &--solid {
+    background: var(--ck-lime);
+    border-color: var(--ck-lime);
+    color: var(--ck-dark);
+  }
+}

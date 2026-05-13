@@ -1,0 +1,7 @@
+.ck-container,
+.ck-header__inner,
+.ck-hero__inner {
+  margin-inline: auto;
+  max-width: var(--ck-max);
+  width: #{'min(calc(100% - var(--ck-gutter) * 2), var(--ck-max))'};
+}

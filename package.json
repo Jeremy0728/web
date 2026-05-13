@@ -1,0 +1,27 @@
+{
+  "name": "web",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "sass assets/scss/style.scss style.css --style=expanded --source-map",
+    "build:prod": "sass assets/scss/style.scss style.css --style=expanded --no-source-map",
+    "dev": "concurrently \"npm:watch\" \"npm:serve\"",
+    "lint:scss": "stylelint \"assets/scss/**/*.scss\"",
+    "lint:scss:fix": "stylelint \"assets/scss/**/*.scss\" --fix",
+    "watch": "sass assets/scss/style.scss style.css --style=expanded --source-map --watch",
+    "serve": "http-server . -p 5173 -c-1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "http-server": "^14.1.1",
+    "sass": "^1.95.1",
+    "stylelint": "^17.11.0",
+    "stylelint-config-standard-scss": "^17.0.0"
+  }
+}

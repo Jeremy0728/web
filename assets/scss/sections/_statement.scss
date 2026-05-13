@@ -1,0 +1,51 @@
+.ck-statement {
+  background: var(--ck-white);
+  color: var(--ck-dark);
+  padding: 100px 0;
+}
+
+.ck-statement__text {
+  font-family: var(--ck-font-display);
+  font-size: clamp(44px, 4.9vw, 75px);
+  line-height: 1;
+  margin: 0;
+  text-align: center;
+}
+
+.ck-statement__image {
+  border-radius: 999px;
+  display: inline-block;
+  height: 65px;
+  margin: 0 10px;
+  object-fit: cover;
+  transform: translateY(10px);
+  width: 174px;
+}
+
+.ck-statement__image--wide {
+  width: 281px;
+}
+
+.ck-statement__pill {
+  border: 2px solid var(--ck-lime);
+  border-radius: 999px;
+  display: inline-block;
+  height: 66px;
+  transform: translateY(12px) rotate(-4deg);
+  width: 280px;
+}
+
+.ck-statement__pill--small {
+  width: 240px;
+}
+
+.ck-statement__signature {
+  align-items: center;
+  display: flex;
+  font-family: var(--ck-font-display);
+  font-size: 20px;
+  gap: 20px;
+  justify-content: center;
+  margin: 50px 0 0;
+  text-transform: uppercase;
+}

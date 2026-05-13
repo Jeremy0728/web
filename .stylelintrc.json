@@ -1,0 +1,30 @@
+{
+  "extends": "stylelint-config-standard-scss",
+  "rules": {
+    "alpha-value-notation": null,
+    "color-function-alias-notation": null,
+    "color-function-notation": null,
+    "color-hex-length": "long",
+    "custom-property-pattern": "^ck-[a-z0-9-]+$",
+    "declaration-empty-line-before": null,
+    "media-feature-range-notation": null,
+    "property-no-unknown": [
+      true,
+      {
+        "ignoreProperties": ["text-stroke"]
+      }
+    ],
+    "selector-class-pattern": [
+      "^(creative-key|creative-key-page|ck-[a-z0-9]+(?:-[a-z0-9]+)*(?:__(?:[a-z0-9]+(?:-[a-z0-9]+)*))?(?:--(?:[a-z0-9]+(?:-[a-z0-9]+)*))?)$",
+      {
+        "message": "Use project classes with the ck- prefix and BEM-style naming."
+      }
+    ],
+    "value-keyword-case": [
+      "lower",
+      {
+        "ignoreKeywords": ["Anton", "Arial", "Impact", "Poppins", "currentColor"]
+      }
+    ]
+  }
+}

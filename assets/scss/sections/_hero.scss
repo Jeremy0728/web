@@ -1,0 +1,158 @@
+.ck-hero {
+  background:
+    radial-gradient(circle at 50% 34%, rgba(255, 255, 255, 0.12), transparent 20%),
+    linear-gradient(180deg, var(--ck-blue), var(--ck-blue));
+}
+
+.ck-hero__inner {
+  min-height: 875px;
+  position: relative;
+}
+
+.ck-hero__title {
+  color: var(--ck-lime);
+  font-family: var(--ck-font-display);
+  font-size: clamp(90px, 15.625vw, 300px);
+  left: 50%;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  margin: 0;
+  position: absolute;
+  text-align: center;
+  text-transform: uppercase;
+  top: 70px;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  z-index: 1;
+}
+
+.ck-hero__title span {
+  display: block;
+}
+
+.ck-hero__title--outline {
+  color: transparent;
+  -webkit-text-stroke: 2px var(--ck-lime);
+  text-stroke: 2px var(--ck-lime);
+  z-index: 4;
+}
+
+.ck-hero__figure {
+  bottom: 0;
+  left: 50%;
+  margin: 0;
+  max-width: 875px;
+  position: absolute;
+  transform: translateX(-50%);
+  width: min(66vw, 875px);
+  z-index: 2;
+}
+
+.ck-hero__image {
+  height: auto;
+  width: 100%;
+}
+
+.ck-hero__people {
+  left: 0;
+  position: absolute;
+  top: 60px;
+  width: 154px;
+  z-index: 5;
+}
+
+.ck-hero__avatars {
+  display: flex;
+}
+
+.ck-hero__avatar {
+  border: 5px solid var(--ck-blue);
+  border-radius: 999px;
+  height: 60px;
+  margin-right: -20px;
+  object-fit: cover;
+  width: 60px;
+}
+
+.ck-hero__microcopy {
+  border-top: 2px solid var(--ck-lime);
+  color: var(--ck-white);
+  font-family: var(--ck-font-display);
+  font-size: 16px;
+  line-height: 1.2;
+  margin: 20px 0 0;
+  padding-top: 20px;
+  text-transform: uppercase;
+}
+
+.ck-hero__stats {
+  display: grid;
+  gap: 30px;
+  left: 0;
+  position: absolute;
+  top: 360px;
+  width: 242px;
+  z-index: 5;
+}
+
+.ck-hero__stat {
+  border-bottom: 2px solid var(--ck-lime);
+  padding-bottom: 24px;
+}
+
+.ck-hero__stat-value {
+  color: var(--ck-white);
+  display: block;
+  font-size: clamp(42px, 4vw, 60px);
+  font-weight: 600;
+  line-height: 1;
+}
+
+.ck-hero__stat-value span {
+  color: var(--ck-lime);
+  font-size: 32px;
+}
+
+.ck-hero__stat-label {
+  color: var(--ck-soft);
+  display: block;
+  font-family: var(--ck-font-display);
+  font-size: 20px;
+  line-height: 1.2;
+  margin-top: 10px;
+  text-transform: uppercase;
+}
+
+.ck-hero__content {
+  position: absolute;
+  right: 0%;
+  top: 47%;
+  width: 242px;
+  z-index: 6;
+}
+
+.ck-hero__copy {
+  color: var(--ck-muted);
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0 0 20px;
+}
+
+.ck-hero__play {
+  align-items: center;
+  background: var(--ck-lime);
+  border-radius: 999px;
+  display: inline-flex;
+  height: 70px;
+  justify-content: center;
+  margin-top: 45px;
+  width: 70px;
+}
+
+.ck-hero__play-icon {
+  border-bottom: 8px solid transparent;
+  border-left: 12px solid var(--ck-dark);
+  border-top: 8px solid transparent;
+  display: block;
+  margin-left: 4px;
+}

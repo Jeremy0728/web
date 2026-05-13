@@ -1,0 +1,90 @@
+.ck-header {
+  background: var(--ck-blue);
+  padding: 15px 0;
+}
+
+.ck-header__inner {
+  align-items: center;
+  display: grid;
+  gap: 28px;
+  grid-template-columns: 268px minmax(0, 1fr) 268px;
+  min-height: 84px;
+}
+
+.ck-header__brand {
+  display: inline-flex;
+}
+
+.ck-header__logo {
+  height: 84px;
+  object-fit: contain;
+  width: 268px;
+}
+
+.ck-header__menu {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0;
+  justify-content: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.ck-header__link {
+  color: var(--ck-white);
+  display: block;
+  font-family: var(--ck-font-display);
+  font-size: 16px;
+  letter-spacing: 0.5px;
+  line-height: 1.2;
+  padding: 20px 15px;
+  text-transform: uppercase;
+}
+
+.ck-header__link--active,
+.ck-header__link:focus-visible,
+.ck-header__link:hover {
+  color: var(--ck-lime);
+}
+
+.ck-header__phone {
+  align-items: center;
+  display: flex;
+  gap: 20px;
+  justify-content: flex-end;
+}
+
+.ck-header__phone-icon {
+  align-items: center;
+  background: var(--ck-lime);
+  border-radius: 999px;
+  color: var(--ck-dark);
+  display: inline-flex;
+  font-family: var(--ck-font-display);
+  font-size: 28px;
+  height: 60px;
+  justify-content: center;
+  line-height: 1;
+  transform: rotate(45deg);
+  width: 60px;
+}
+
+.ck-header__phone-copy {
+  display: grid;
+  gap: 5px;
+}
+
+.ck-header__phone-label {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 18px;
+  text-transform: uppercase;
+}
+
+.ck-header__phone-number {
+  font-family: var(--ck-font-display);
+  font-size: 20px;
+  line-height: 24px;
+}

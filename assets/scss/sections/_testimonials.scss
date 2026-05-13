@@ -1,0 +1,15 @@
+.ck-testimonials {
+  background: var(--ck-soft);
+  color: var(--ck-dark);
+  padding: 100px 0;
+}
+
+.ck-testimonials .ck-section-heading {
+  grid-template-columns: 210px 1fr;
+}
+
+.ck-testimonials__grid {
+  display: grid;
+  gap: 30px;
+  grid-template-columns: repeat(2, 1fr);
+}

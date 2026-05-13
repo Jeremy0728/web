@@ -1,0 +1,13 @@
+@use "sass:map";
+
+$breakpoints: (
+  "desktop-narrow": 1180px,
+  "tablet": 860px,
+  "mobile": 560px,
+);
+
+@mixin down($breakpoint) {
+  @media (max-width: map.get($breakpoints, $breakpoint)) {
+    @content;
+  }
+}

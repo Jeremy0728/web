@@ -1,0 +1,46 @@
+.ck-project-card {
+  min-height: 420px;
+  overflow: hidden;
+  position: relative;
+
+  &--large {
+    grid-row: span 2;
+    min-height: 864px;
+  }
+
+  &__image {
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    width: 100%;
+  }
+
+  &__content {
+    background: linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.82));
+    bottom: 0;
+    left: 0;
+    padding: 40px;
+    position: absolute;
+    right: 0;
+  }
+
+  &__meta {
+    color: var(--ck-lime);
+    display: block;
+    font-family: var(--ck-font-display);
+    font-size: 16px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+  }
+
+  &__title {
+    color: var(--ck-white);
+    font-family: var(--ck-font-display);
+    font-size: clamp(36px, 3vw, 58px);
+    font-weight: 400;
+    line-height: 1.05;
+    margin: 0;
+    text-transform: uppercase;
+  }
+}

@@ -1,0 +1,10 @@
+.ck-services {
+  background: var(--ck-dark);
+  padding: 100px 0;
+}
+
+.ck-services__grid {
+  align-items: start;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}

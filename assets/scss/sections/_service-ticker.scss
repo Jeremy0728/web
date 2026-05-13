@@ -1,0 +1,22 @@
+.ck-service-ticker {
+  background: var(--ck-blue);
+  overflow: hidden;
+  padding: 22px 0 54px;
+}
+
+.ck-service-ticker__track {
+  align-items: center;
+  display: flex;
+  gap: 32px;
+  width: max-content;
+}
+
+.ck-service-ticker__item {
+  color: var(--ck-lime);
+  font-family: var(--ck-font-display);
+  font-size: clamp(52px, 5.5vw, 100px);
+  line-height: 1;
+  padding-left: 48px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
