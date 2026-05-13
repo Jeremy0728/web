@@ -5,7 +5,7 @@
     "color-function-alias-notation": null,
     "color-function-notation": null,
     "color-hex-length": "long",
-    "custom-property-pattern": "^ck-[a-z0-9-]+$",
+    "custom-property-pattern": "^(ck|font|line-height|color)-[a-z0-9-]+$",
     "declaration-empty-line-before": null,
     "media-feature-range-notation": null,
     "property-no-unknown": [

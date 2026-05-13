@@ -2,6 +2,6 @@
 .ck-header__inner,
 .ck-hero__inner {
   margin-inline: auto;
-  max-width: var(--ck-max);
-  width: #{'min(calc(100% - var(--ck-gutter) * 2), var(--ck-max))'};
+  max-width: var(--ck-layout-max);
+  width: #{'min(calc(100% - var(--ck-layout-gutter) * 2), var(--ck-layout-max))'};
 }

@@ -95,7 +95,6 @@ web/
       style.scss
       abstracts/
         _tokens.scss
-        _breakpoints.scss
         _mixins.scss
       base/
         _reset.scss
@@ -132,7 +131,6 @@ Recommended ordering, matching the original cascade as closely as possible:
 
 ```scss
 @use "abstracts/tokens";
-@use "abstracts/breakpoints";
 @use "abstracts/mixins";
 @use "base/reset";
 @use "base/typography";
@@ -169,12 +167,14 @@ Keep the current breakpoint behavior unless the user asks for a responsive redes
 - `tablet`: `max-width: 860px`
 - `mobile`: `max-width: 560px`
 
-Define these once in `abstracts/_breakpoints.scss`, then use a mixin such as:
+Define these directly in `abstracts/_mixins.scss` when a separate breakpoint map would only add dead indirection:
 
 ```scss
-@mixin down($breakpoint) {
-  @media (max-width: map-get($breakpoints, $breakpoint)) {
-    @content;
+@mixin breakpoint($point) {
+  @if $point == max-desktop-narrow {
+    @media (max-width: 1180px) {
+      @content;
+    }
   }
 }
 ```

@@ -12,21 +12,21 @@
     />
     <link rel="stylesheet" href="./style.css" />
   </head>
-  <body class="creative-key-page">
+  <body>
     <div class="creative-key">
       <header class="ck-header" aria-label="Site header">
         <div class="ck-header__inner">
           <a class="ck-header__brand" href="./" aria-label="Aurelia home">
-            <img class="ck-header__logo" src="../assets/logo.png" alt="Aurelia Digital" />
+            <img class="ck-header__logo" src="assets/img/brand/logo.png" alt="Aurelia Digital" />
           </a>
 
           <nav class="ck-header__nav" aria-label="Primary navigation">
             <ul class="ck-header__menu">
               <li class="ck-header__item"><a class="ck-header__link ck-header__link--active" href="./">Home</a></li>
-              <li class="ck-header__item"><a class="ck-header__link" href="../about/">About Us</a></li>
-              <li class="ck-header__item"><a class="ck-header__link" href="../services/">Our Services</a></li>
-              <li class="ck-header__item"><a class="ck-header__link" href="../portfolio/">Portfolio</a></li>
-              <li class="ck-header__item"><a class="ck-header__link" href="../contact/">Contact Us</a></li>
+              <li class="ck-header__item"><a class="ck-header__link" href="#about">About Us</a></li>
+              <li class="ck-header__item"><a class="ck-header__link" href="#services">Our Services</a></li>
+              <li class="ck-header__item"><a class="ck-header__link" href="#portfolio">Portfolio</a></li>
+              <li class="ck-header__item"><a class="ck-header__link" href="#contact">Contact Us</a></li>
             </ul>
           </nav>
 
@@ -45,9 +45,9 @@
           <div class="ck-hero__inner">
             <div class="ck-hero__people" aria-label="Creative team preview">
               <div class="ck-hero__avatars">
-                <img class="ck-hero__avatar" src="../assets/avatar-redhead.jpg" alt="Team member portrait" />
-                <img class="ck-hero__avatar" src="../assets/avatar-journalist.jpg" alt="Team member portrait" />
-                <img class="ck-hero__avatar" src="../assets/avatar-smiling-man.jpg" alt="Team member portrait" />
+                <img class="ck-hero__avatar" src="assets/img/people/avatar-redhead.jpg" alt="Team member portrait" />
+                <img class="ck-hero__avatar" src="assets/img/people/avatar-journalist.jpg" alt="Team member portrait" />
+                <img class="ck-hero__avatar" src="assets/img/people/avatar-smiling-man.jpg" alt="Team member portrait" />
               </div>
               <p class="ck-hero__microcopy">The expert team brings a creativity to every project.</p>
             </div>
@@ -77,18 +77,20 @@
             </p>
 
             <figure class="ck-hero__figure">
-              <img class="ck-hero__image" src="../assets/hero-listening-girl.png" alt="Smiling woman listening to music" />
+              <img class="ck-hero__image" src="assets/img/hero/hero-listening-girl.png" alt="Smiling woman listening to music" />
             </figure>
+
+            <img class="ck-hero__decorative-motion ck-hero__decorative-motion--a ck-animation ck-animation--rotate" src="assets/icons/decorative-motion-a.svg" alt="" aria-hidden="true" />
 
             <div class="ck-hero__content">
               <p class="ck-hero__copy">
                 Lorem ipsum do adipiscing elit. Ut elit tellus luctus nec ullamcorper mattis pulvinar dapibus leo.
               </p>
-              <a class="ck-button ck-button--light" href="../contact/">
+              <a class="ck-button ck-button--light ck-animation ck-animation--shrink" href="#contact">
                 <span class="ck-button__label">Get Started</span>
                 <span class="ck-button__icon" aria-hidden="true"></span>
               </a>
-              <a class="ck-hero__play" href="https://www.youtube.com/embed/VhBl3dHT5SY" aria-label="Play agency video">
+              <a class="ck-hero__play ck-ripple" href="https://www.youtube.com/embed/VhBl3dHT5SY" aria-label="Play agency video">
                 <span class="ck-hero__play-icon" aria-hidden="true"></span>
               </a>
             </div>
@@ -109,7 +111,7 @@
           </div>
         </section>
 
-        <section class="ck-services" id="services" aria-labelledby="services-title">
+        <section class="ck-services ck-section-padding" id="services" aria-labelledby="services-title">
           <div class="ck-container">
             <div class="ck-section-heading ck-section-heading--dark">
               <div class="ck-section-heading__eyebrow">
@@ -117,7 +119,7 @@
                 <span>What We Do</span>
               </div>
               <h2 class="ck-section-heading__title" id="services-title">Designing for seamless and enjoyable interactions.</h2>
-              <a class="ck-button ck-button--lime" href="../portfolio/">
+              <a class="ck-button ck-button--lime" href="#services">
                 <span class="ck-button__label">All Services</span>
                 <span class="ck-button__icon" aria-hidden="true"></span>
               </a>
@@ -127,17 +129,17 @@
               <article class="ck-service-card">
                 <div class="ck-service-card__body">
                   <h3 class="ck-service-card__title">Brand Building &amp; Strategy.</h3>
-                  <a class="ck-service-card__arrow" href="../contact/" aria-label="Open brand building service"></a>
+                  <a class="ck-service-card__arrow" href="#contact" aria-label="Open brand building service"></a>
                   <p class="ck-service-card__copy">Lorem ipsum do adipiscing elit. Ut elit tellus luctus nec ullamcorper mattis pulvinar dapibus leo.</p>
                 </div>
-                <img class="ck-service-card__image" src="../assets/service-brand-strategy.jpg" alt="Creative team reviewing brand strategy" />
+                <img class="ck-service-card__image" src="assets/img/services/service-brand-strategy.jpg" alt="Creative team reviewing brand strategy" />
               </article>
 
               <article class="ck-service-card ck-service-card--featured">
-                <img class="ck-service-card__image" src="../assets/service-digital-solution.jpg" alt="Team discussing digital product ideas" />
+                <img class="ck-service-card__image" src="assets/img/services/service-digital-solution.jpg" alt="Team discussing digital product ideas" />
                 <div class="ck-service-card__body">
                   <h3 class="ck-service-card__title">Creative Digital Solution.</h3>
-                  <a class="ck-service-card__arrow" href="../contact/" aria-label="Open digital solution service"></a>
+                  <a class="ck-service-card__arrow" href="#contact" aria-label="Open digital solution service"></a>
                   <p class="ck-service-card__copy">Lorem ipsum do adipiscing elit. Ut elit tellus luctus nec ullamcorper mattis pulvinar dapibus leo.</p>
                 </div>
               </article>
@@ -145,16 +147,16 @@
               <article class="ck-service-card">
                 <div class="ck-service-card__body">
                   <h3 class="ck-service-card__title">Marketing &amp; Campaign.</h3>
-                  <a class="ck-service-card__arrow" href="../contact/" aria-label="Open marketing campaign service"></a>
+                  <a class="ck-service-card__arrow" href="#contact" aria-label="Open marketing campaign service"></a>
                   <p class="ck-service-card__copy">Lorem ipsum do adipiscing elit. Ut elit tellus luctus nec ullamcorper mattis pulvinar dapibus leo.</p>
                 </div>
-                <img class="ck-service-card__image" src="../assets/service-marketing-campaign.jpg" alt="Marketing team working around computers" />
+                <img class="ck-service-card__image" src="assets/img/services/service-marketing-campaign.jpg" alt="Marketing team working around computers" />
               </article>
             </div>
           </div>
         </section>
 
-        <section class="ck-about" id="about" aria-labelledby="about-title">
+        <section class="ck-about ck-section-padding" id="about" aria-labelledby="about-title">
           <div class="ck-container ck-about__grid">
             <div class="ck-about__intro">
               <div class="ck-section-heading__eyebrow">
@@ -179,11 +181,11 @@
             </div>
 
             <figure class="ck-about__portrait">
-              <img class="ck-about__portrait-image" src="../assets/about-woman-smoothie.png" alt="Woman with curly hair enjoying a smoothie" />
+              <img class="ck-about__portrait-image" src="assets/img/about/about-woman-smoothie.png" alt="Woman with curly hair enjoying a smoothie" />
             </figure>
 
             <aside class="ck-about__metrics" aria-label="Capability metrics">
-              <img class="ck-about__thumb" src="../assets/about-laptop.jpg" alt="Woman working online with a laptop" />
+              <img class="ck-about__thumb" src="assets/img/about/about-laptop.jpg" alt="Woman working online with a laptop" />
 
               <div class="ck-progress">
                 <div class="ck-progress__label">
@@ -208,7 +210,7 @@
               </div>
 
               <p class="ck-about__small-copy">Consectetuer adipiscing congue aptent placera senec efficitur aptent malesuada sit conubia tincidunt iaculis.</p>
-              <a class="ck-button ck-button--blue" href="../contact/">
+              <a class="ck-button ck-button--blue" href="#about">
                 <span class="ck-button__label">About Us</span>
                 <span class="ck-button__icon" aria-hidden="true"></span>
               </a>
@@ -219,29 +221,46 @@
         <section class="ck-partners" aria-label="Partner logos">
           <div class="ck-container">
             <div class="ck-partners__panel">
-              <img class="ck-partners__logo" src="../assets/partner-1.png" alt="Partner logo 1" />
-              <img class="ck-partners__logo" src="../assets/partner-2.png" alt="Partner logo 2" />
-              <img class="ck-partners__logo" src="../assets/partner-3.png" alt="Partner logo 3" />
-              <img class="ck-partners__logo" src="../assets/partner-4.png" alt="Partner logo 4" />
-              <img class="ck-partners__logo" src="../assets/partner-5.png" alt="Partner logo 5" />
-              <img class="ck-partners__logo" src="../assets/partner-6.png" alt="Partner logo 6" />
-              <img class="ck-partners__logo" src="../assets/partner-7.png" alt="Partner logo 7" />
-              <img class="ck-partners__logo" src="../assets/partner-8.png" alt="Partner logo 8" />
+              <img class="ck-partners__logo" src="assets/img/partners/partner-1.png" alt="Partner logo 1" />
+              <img class="ck-partners__logo" src="assets/img/partners/partner-2.png" alt="Partner logo 2" />
+              <img class="ck-partners__logo" src="assets/img/partners/partner-3.png" alt="Partner logo 3" />
+              <img class="ck-partners__logo" src="assets/img/partners/partner-4.png" alt="Partner logo 4" />
+              <img class="ck-partners__logo" src="assets/img/partners/partner-5.png" alt="Partner logo 5" />
+              <img class="ck-partners__logo" src="assets/img/partners/partner-6.png" alt="Partner logo 6" />
+              <img class="ck-partners__logo" src="assets/img/partners/partner-7.png" alt="Partner logo 7" />
+              <img class="ck-partners__logo" src="assets/img/partners/partner-8.png" alt="Partner logo 8" />
             </div>
           </div>
         </section>
 
-        <section class="ck-statement" aria-label="Agency statement">
+        <section class="ck-statement ck-section-padding" aria-label="Agency statement">
           <div class="ck-container">
             <p class="ck-statement__text">
-              <span class="ck-statement__pill" aria-hidden="true"></span>
-              innovators, and storytellers committed to understanding
-              <img class="ck-statement__image" src="../assets/statement-team.jpg" alt="Three women posing together" />
-              each brand's unique
-              <img class="ck-statement__image ck-statement__image--wide" src="../assets/statement-smoothie.jpg" alt="Woman with curly hair enjoying a smoothie" />
-              identity. We immerse ourselves in your vision, blending strategy with
-              <span class="ck-statement__pill ck-statement__pill--small" aria-hidden="true"></span>
-              to create brands that don't just exist but thrive in the hearts of their audience.
+              <span class="ck-statement__line">
+                <span class="ck-statement__highlight ck-statement__highlight--blue">&quot;We are creators,</span>
+                innovators, and, storytellers
+              </span>
+              <span class="ck-statement__line">
+                committed to understanding
+                <img class="ck-statement__image" src="assets/img/statement/statement-team.jpg" alt="Three women posing together" />
+                each brand's
+              </span>
+              <span class="ck-statement__line">
+                unique
+                <img class="ck-statement__image ck-statement__image--wide" src="assets/img/statement/statement-smoothie.jpg" alt="Woman with curly hair enjoying a smoothie" />
+                identity. <span class="ck-statement__outline">We immerse ourselves in</span>
+              </span>
+              <span class="ck-statement__line">
+                <span class="ck-statement__outline">your vision,</span> blending strategy with
+                <span class="ck-statement__accent">creativity</span> to
+              </span>
+              <span class="ck-statement__line">
+                <span class="ck-statement__highlight ck-statement__highlight--lime">built brands</span>
+                that don't just exist but thrive in the
+              </span>
+              <span class="ck-statement__line">
+                hearts of their <span class="ck-statement__outline ck-statement__outline--lime">audiences.&quot;</span>
+              </span>
             </p>
             <p class="ck-statement__signature">
               <span class="ck-spark" aria-hidden="true"></span>
@@ -250,37 +269,40 @@
           </div>
         </section>
 
-        <section class="ck-portfolio" id="portfolio" aria-labelledby="portfolio-title">
+        <section class="ck-portfolio ck-section-padding" id="portfolio" aria-labelledby="portfolio-title">
           <div class="ck-container">
-            <div class="ck-section-heading ck-section-heading--dark">
+            <div class="ck-section-heading ck-portfolio__heading">
               <div class="ck-section-heading__eyebrow">
                 <span class="ck-spark" aria-hidden="true"></span>
-                <span>Featured Work</span>
+                <span>Our Work</span>
               </div>
-              <h2 class="ck-section-heading__title" id="portfolio-title">Projects shaped for bold brand moments.</h2>
-              <a class="ck-button ck-button--lime" href="../contact/">
-                <span class="ck-button__label">View Portfolio</span>
-                <span class="ck-button__icon" aria-hidden="true"></span>
-              </a>
+              <h2 class="ck-section-heading__title" id="portfolio-title">Transforming ideas into memorable brand experiences.</h2>
+              <div class="ck-portfolio__intro">
+                <p>Lorem ipsum odor amet, consectetuer adipiscing elit. Congue aptent placerat neque senectus amet cras efficitur. Aptent malesuada</p>
+                <a class="ck-button ck-button--blue" href="#contact">
+                  <span class="ck-button__label">Contact Us</span>
+                  <span class="ck-button__icon" aria-hidden="true"></span>
+                </a>
+              </div>
             </div>
 
             <div class="ck-portfolio__grid">
               <article class="ck-project-card ck-project-card--large">
-                <img class="ck-project-card__image" src="../assets/project-branding.jpg" alt="Branding project presentation" />
+                <img class="ck-project-card__image" src="assets/img/portfolio/project-branding.jpg" alt="Branding project presentation" />
                 <div class="ck-project-card__content">
                   <span class="ck-project-card__meta">Brand Identity</span>
-                  <h3 class="ck-project-card__title">Montra Studio Launch</h3>
+                  <h3 class="ck-project-card__title">Stellar Vision - Branding &amp; Identity</h3>
                 </div>
               </article>
               <article class="ck-project-card">
-                <img class="ck-project-card__image" src="../assets/project-web.jpg" alt="Web design project mockup" />
+                <img class="ck-project-card__image" src="assets/img/portfolio/project-web.jpg" alt="Web design project mockup" />
                 <div class="ck-project-card__content">
                   <span class="ck-project-card__meta">Web Design</span>
-                  <h3 class="ck-project-card__title">Aural Product System</h3>
+                  <h3 class="ck-project-card__title">Horizon Hub - Website Design</h3>
                 </div>
               </article>
               <article class="ck-project-card">
-                <img class="ck-project-card__image" src="../assets/project-campaign.jpg" alt="Campaign visual system" />
+                <img class="ck-project-card__image" src="assets/img/portfolio/project-campaign.jpg" alt="Campaign visual system" />
                 <div class="ck-project-card__content">
                   <span class="ck-project-card__meta">Campaign</span>
                   <h3 class="ck-project-card__title">Signal Social Rollout</h3>
@@ -290,7 +312,56 @@
           </div>
         </section>
 
-        <section class="ck-testimonials" id="testimonials" aria-labelledby="testimonials-title">
+        <section class="ck-awards ck-section-padding" aria-labelledby="awards-title">
+          <div class="ck-container">
+            <div class="ck-awards__header">
+              <div class="ck-awards__eyebrow">
+                <span class="ck-spark" aria-hidden="true"></span>
+                <span>Aurelia Awards</span>
+              </div>
+              <h2 class="ck-awards__title" id="awards-title">
+                <span class="ck-awards__title-line ck-awards__title-line--top">Celebrating <span class="ck-awards__title-accent">excellence</span></span>
+                <span class="ck-awards__title-line ck-awards__title-line--bottom">in creativity.</span>
+              </h2>
+              <p class="ck-awards__copy">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin hendrerit leo at leo feugiat, in ultrices nunc sollicitudin. Nunc sit amet ligula a sapien porttitor commodo ac sed lorem cras nec velit vitae
+              </p>
+            </div>
+
+            <div class="ck-awards__list">
+              <article class="ck-awards__item">
+                <div>
+                  <p class="ck-awards__meta">Design Excellence Awards</p>
+                  <h3 class="ck-awards__name">2023 Creative Agency of the Year</h3>
+                </div>
+                <a class="ck-awards__link" href="#contact">Discover More</a>
+              </article>
+              <article class="ck-awards__item">
+                <div>
+                  <p class="ck-awards__meta">Marketing Innovators Guild</p>
+                  <h3 class="ck-awards__name">Best Digital Campaign 2022</h3>
+                </div>
+                <a class="ck-awards__link" href="#contact">Discover More</a>
+              </article>
+              <article class="ck-awards__item">
+                <div>
+                  <p class="ck-awards__meta">Global Design Forum</p>
+                  <h3 class="ck-awards__name">Top Branding Agency 2021</h3>
+                </div>
+                <a class="ck-awards__link" href="#contact">Discover More</a>
+              </article>
+              <article class="ck-awards__item">
+                <div>
+                  <p class="ck-awards__meta">Creative Leaders Summit</p>
+                  <h3 class="ck-awards__name">Award for Outstanding Innovation</h3>
+                </div>
+                <a class="ck-awards__link" href="#contact">Discover More</a>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="ck-testimonials ck-section-padding" id="testimonials" aria-labelledby="testimonials-title">
           <div class="ck-container">
             <div class="ck-section-heading">
               <div class="ck-section-heading__eyebrow">
@@ -306,7 +377,7 @@
                   &ldquo;Aurelia's expertise brought a fresh perspective to our rebranding efforts. They were highly responsive and delivered incredible designs.&rdquo;
                 </p>
                 <footer class="ck-testimonial__author">
-                  <img class="ck-testimonial__avatar" src="../assets/avatar-oliver.jpg" alt="Oliver Nguyen" />
+                  <img class="ck-testimonial__avatar" src="assets/img/people/avatar-oliver.jpg" alt="Oliver Nguyen" />
                   <span>
                     <strong>Oliver Nguyen</strong>
                     <small>Operation Heads</small>
@@ -319,7 +390,7 @@
                   &ldquo;The team translated our strategy into a visual system that feels clear, confident, and easy for our team to use every day.&rdquo;
                 </p>
                 <footer class="ck-testimonial__author">
-                  <img class="ck-testimonial__avatar" src="../assets/avatar-journalist.jpg" alt="Maya Carter" />
+                  <img class="ck-testimonial__avatar" src="assets/img/people/avatar-journalist.jpg" alt="Maya Carter" />
                   <span>
                     <strong>Maya Carter</strong>
                     <small>Brand Director</small>
@@ -330,7 +401,7 @@
           </div>
         </section>
 
-        <section class="ck-contact" id="contact" aria-labelledby="contact-title">
+        <section class="ck-contact ck-section-padding" id="contact" aria-labelledby="contact-title">
           <div class="ck-container ck-contact__panel">
             <div>
               <span class="ck-contact__eyebrow">Let's collaborate</span>
@@ -347,7 +418,7 @@
       <footer class="ck-footer" aria-label="Footer">
         <div class="ck-container ck-footer__grid">
           <section class="ck-footer__brand" aria-label="Aurelia contact">
-            <img class="ck-footer__logo" src="../assets/logo.png" alt="Aurelia Digital" />
+            <img class="ck-footer__logo" src="assets/img/brand/logo.png" alt="Aurelia Digital" />
             <h2 class="ck-footer__heading">Contact Us</h2>
             <address class="ck-footer__address">123 Montra Studio Bulevard., Los Angeles, CA 90210</address>
             <a class="ck-footer__link" href="tel:+18002345678">+1 (800) 234-5678</a>
@@ -356,11 +427,11 @@
           <nav class="ck-footer__nav" aria-label="Footer pages">
             <h2 class="ck-footer__heading">Pages</h2>
             <a class="ck-footer__link" href="./">Home</a>
-            <a class="ck-footer__link" href="../about/">About Us</a>
-            <a class="ck-footer__link" href="../services/">Services</a>
-            <a class="ck-footer__link" href="../portfolio/">Portfolio</a>
-            <a class="ck-footer__link" href="./#testimonials">Testimonials</a>
-            <a class="ck-footer__link" href="../contact/">Contact</a>
+            <a class="ck-footer__link" href="#about">About Us</a>
+            <a class="ck-footer__link" href="#services">Services</a>
+            <a class="ck-footer__link" href="#portfolio">Portfolio</a>
+            <a class="ck-footer__link" href="#testimonials">Testimonials</a>
+            <a class="ck-footer__link" href="#contact">Contact</a>
           </nav>
 
           <nav class="ck-footer__nav" aria-label="Social links">

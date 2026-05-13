@@ -1,0 +1,63 @@
+@use "../abstracts/mixins";
+@use "../abstracts/variables" as *;
+
+.ck-section-padding {
+  padding-block: 100px;
+}
+
+.ck-about {
+  padding-block-end: 0;
+}
+
+.ck-partners {
+  padding-block: 0 100px;
+}
+
+.ck-section-heading {
+  align-items: flex-start;
+  display: grid;
+  gap: var(--ck-space-xl);
+  grid-template-columns: 155px minmax(0, 1fr) auto;
+  margin-bottom: 80px;
+
+  &--dark {
+    color: $color-white;
+  }
+
+  &__eyebrow {
+    align-items: center;
+    display: flex;
+    font-family: $font-heading;
+    font-size: var(--ck-font-size-label);
+    gap: var(--ck-space-md);
+    line-height: var(--ck-line-height-tight);
+    text-transform: uppercase;
+
+    .ck-spark {
+      height: 20px;
+      width: 20px;
+    }
+  }
+
+  &__title {
+    font-family: $font-heading;
+    font-size: clamp(48px, 4vw, 75px);
+    font-weight: 400;
+    line-height: 1.13;
+    margin: -7px 0 0;
+    max-width: 1000px;
+    text-transform: uppercase;
+  }
+}
+
+@include mixins.breakpoint(max-desktop-narrow) {
+  .ck-section-heading {
+    grid-template-columns: 1fr;
+  }
+}
+
+@include mixins.breakpoint(max-tablet) {
+  .ck-section-padding {
+    padding-block: 72px;
+  }
+}

@@ -1,7 +1,9 @@
+@use "../abstracts/mixins";
+@use "../abstracts/variables" as *;
+
 .ck-testimonials {
-  background: var(--ck-soft);
-  color: var(--ck-dark);
-  padding: 100px 0;
+  background: $color-surface-soft;
+  color: $color-ink;
 }
 
 .ck-testimonials .ck-section-heading {
@@ -10,6 +12,12 @@
 
 .ck-testimonials__grid {
   display: grid;
-  gap: 30px;
+  gap: var(--ck-space-lg);
   grid-template-columns: repeat(2, 1fr);
+}
+
+@include mixins.breakpoint(max-tablet) {
+  .ck-testimonials__grid {
+    grid-template-columns: 1fr;
+  }
 }

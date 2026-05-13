@@ -1,5 +1,8 @@
+@use "../abstracts/mixins";
+@use "../abstracts/variables" as *;
+
 .ck-header {
-  background: var(--ck-blue);
+  background: $color-brand-blue;
   padding: 15px 0;
 }
 
@@ -33,12 +36,12 @@
 }
 
 .ck-header__link {
-  color: var(--ck-white);
+  color: $color-white;
   display: block;
-  font-family: var(--ck-font-display);
+  font-family: $font-heading;
   font-size: 16px;
   letter-spacing: 0.5px;
-  line-height: 1.2;
+  line-height: 19.2px;
   padding: 20px 15px;
   text-transform: uppercase;
 }
@@ -46,27 +49,27 @@
 .ck-header__link--active,
 .ck-header__link:focus-visible,
 .ck-header__link:hover {
-  color: var(--ck-lime);
+  color: $color-accent-lime;
 }
 
 .ck-header__phone {
   align-items: center;
   display: flex;
-  gap: 20px;
+  gap: var(--ck-space-md);
   justify-content: flex-end;
 }
 
 .ck-header__phone-icon {
   align-items: center;
-  background: var(--ck-lime);
-  border-radius: 999px;
-  color: var(--ck-dark);
+  background: $color-accent-lime;
+  border-radius: var(--ck-radius-pill);
+  color: $color-ink;
   display: inline-flex;
-  font-family: var(--ck-font-display);
+  font-family: $font-heading;
   font-size: 28px;
   height: 60px;
   justify-content: center;
-  line-height: 1;
+  line-height: var(--ck-line-height-tight);
   transform: rotate(45deg);
   width: 60px;
 }
@@ -77,14 +80,49 @@
 }
 
 .ck-header__phone-label {
-  font-size: 16px;
-  font-weight: 600;
+  font-size: var(--ck-font-size-body);
+  font-weight: var(--ck-font-weight-semibold);
   line-height: 18px;
   text-transform: uppercase;
 }
 
 .ck-header__phone-number {
-  font-family: var(--ck-font-display);
-  font-size: 20px;
+  font-family: $font-heading;
+  font-size: var(--ck-font-size-label);
   line-height: 24px;
+}
+
+@include mixins.breakpoint(max-desktop-narrow) {
+  .ck-header__inner {
+    grid-template-columns: 220px 1fr;
+  }
+
+  .ck-header__phone {
+    display: none;
+  }
+
+  .ck-header__logo {
+    height: auto;
+    width: 220px;
+  }
+}
+
+@include mixins.breakpoint(max-tablet) {
+  .ck-header__inner {
+    grid-template-columns: 1fr;
+  }
+
+  .ck-header__brand {
+    justify-content: center;
+  }
+
+  .ck-header__link {
+    padding: 10px 12px;
+  }
+}
+
+@include mixins.breakpoint(max-mobile) {
+  .ck-header__menu {
+    justify-content: flex-start;
+  }
 }

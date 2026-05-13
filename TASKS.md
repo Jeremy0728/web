@@ -33,10 +33,10 @@ Nota: reinicia Codex para que las skills nuevas aparezcan automaticamente en la 
 [x] Hacer que `npm run build` y `npm run lint:scss` pasen.
 [x] Instalar skills locales necesarias para migracion, assets y QA.
 [x] Crear inventario inicial de imagenes en `assets/ASSET_AUDIT.md`.
-[ ] Revisar visualmente los assets para identificar cuales corresponden a logo, hero, servicios, about, partners, statement, portfolio y testimonios.
-[ ] Crear estructura final de carpetas: `assets/img/brand`, `hero`, `people`, `services`, `about`, `partners`, `statement`, `portfolio`, `testimonials` y `assets/icons`.
-[ ] Renombrar/copiar assets con nombres semanticos, manteniendo una tabla de origen y destino.
-[ ] Actualizar `index.html` para usar rutas locales `assets/...` en vez de `../assets/...`.
+[x] Revisar visualmente los assets para identificar cuales corresponden a logo, hero, servicios, about, partners, statement, portfolio y testimonios.
+[x] Crear estructura final de carpetas: `assets/img/brand`, `hero`, `people`, `services`, `about`, `partners`, `statement`, `portfolio`, `backgrounds` y `assets/icons`.
+[x] Renombrar/copiar assets con nombres semanticos, manteniendo una tabla de origen y destino.
+[x] Actualizar `index.html` para usar rutas locales `assets/...` en vez de `../assets/...`.
 [ ] Probar la web en `http://localhost:5173` y confirmar que no hay imagenes rotas.
 [ ] Revisar responsive en anchos cercanos a `1440px`, `1180px`, `860px` y `560px`.
 [ ] Migrar reglas responsive desde `_responsive.scss` hacia sus partials duenos cuando sea seguro conservar la cascada.

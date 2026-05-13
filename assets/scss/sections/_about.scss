@@ -1,13 +1,9 @@
-.ck-about,
-.ck-partners {
-  background:
-    radial-gradient(circle, rgba(0, 0, 0, 0.05) 1px, transparent 1px) 0 0 / 6px 6px,
-    var(--ck-soft);
-  color: var(--ck-dark);
-}
+@use "../abstracts/mixins";
+@use "../abstracts/variables" as *;
 
 .ck-about {
-  padding: 100px 0 0;
+  background: $surface-pattern-soft;
+  color: $color-ink;
 }
 
 .ck-about__grid {
@@ -23,7 +19,7 @@
 }
 
 .ck-about__title {
-  font-family: var(--ck-font-display);
+  font-family: $font-heading;
   font-size: clamp(56px, 4vw, 75px);
   font-weight: 400;
   line-height: 1.13;
@@ -33,9 +29,9 @@
 
 .ck-about__copy,
 .ck-about__small-copy {
-  color: var(--ck-text-muted);
-  font-size: 16px;
-  line-height: 1.56;
+  color: $color-text-muted;
+  font-size: var(--ck-font-size-body);
+  line-height: var(--ck-line-height-copy);
   margin: 0;
 }
 
@@ -50,15 +46,15 @@
 .ck-about__feature {
   align-items: center;
   display: flex;
-  font-family: var(--ck-font-display);
-  font-size: 32px;
+  font-family: $font-heading;
+  font-size: var(--ck-font-size-heading-sm);
   gap: 25px;
-  line-height: 1.2;
+  line-height: var(--ck-line-height-label);
   text-transform: uppercase;
 }
 
 .ck-about__feature-icon {
-  border-radius: 999px;
+  border-radius: var(--ck-radius-pill);
   display: inline-block;
   height: 70px;
   position: relative;
@@ -67,7 +63,7 @@
 
 .ck-about__feature-icon::after {
   border: 3px solid currentColor;
-  border-radius: 999px;
+  border-radius: var(--ck-radius-pill);
   content: "";
   height: 30px;
   left: 20px;
@@ -77,18 +73,18 @@
 }
 
 .ck-about__feature-icon--lime {
-  background: var(--ck-lime);
-  color: var(--ck-dark);
+  background: $color-accent-lime;
+  color: $color-ink;
 }
 
 .ck-about__feature-icon--blue {
-  background: var(--ck-blue);
-  color: var(--ck-white);
+  background: $color-brand-blue;
+  color: $color-white;
 }
 
 .ck-about__portrait {
-  background: var(--ck-lime);
-  border: 10px solid var(--ck-dark);
+  background: $color-accent-lime;
+  border: 10px solid $color-ink;
   border-bottom: 0;
   border-radius: 150px 150px 0 0;
   margin: 0;
@@ -108,11 +104,39 @@
 .ck-about__metrics {
   align-self: start;
   display: grid;
-  gap: 20px;
+  gap: var(--ck-space-md);
 }
 
 .ck-about__thumb {
   height: 138px;
   object-fit: cover;
   width: 100%;
+}
+
+@include mixins.breakpoint(max-desktop-narrow) {
+  .ck-about__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .ck-about__portrait {
+    min-height: 520px;
+    order: 3;
+  }
+}
+
+@include mixins.breakpoint(max-tablet) {
+  .ck-about__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@include mixins.breakpoint(max-mobile) {
+  .ck-about__feature {
+    align-items: flex-start;
+    font-size: 26px;
+  }
+
+  .ck-about__portrait {
+    min-height: 410px;
+  }
 }

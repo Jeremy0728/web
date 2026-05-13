@@ -1,10 +1,50 @@
+@use "../abstracts/mixins";
+@use "../abstracts/variables" as *;
+
 .ck-portfolio {
-  background: var(--ck-dark);
-  padding: 100px 0;
+  background: $surface-pattern-soft;
+  color: $color-ink;
+}
+
+.ck-portfolio__heading {
+  grid-template-columns: 155px minmax(0, 1fr) minmax(280px, 360px);
+}
+
+.ck-portfolio__intro {
+  color: $color-text-muted;
+  font-size: var(--ck-font-size-body);
+  line-height: var(--ck-line-height-body);
+
+  p {
+    margin: 0 0 34px;
+  }
 }
 
 .ck-portfolio__grid {
   display: grid;
-  gap: 24px;
-  grid-template-columns: 1.2fr 0.8fr;
+  gap: 48px 52px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.ck-portfolio .ck-project-card--large {
+  margin-top: 110px;
+}
+
+.ck-portfolio .ck-project-card:nth-child(3) {
+  grid-column: 2;
+}
+
+@include mixins.breakpoint(max-tablet) {
+  .ck-portfolio__heading,
+  .ck-portfolio__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ck-portfolio .ck-project-card--large {
+    margin-top: 0;
+  }
+
+  .ck-portfolio .ck-project-card:nth-child(3) {
+    grid-column: auto;
+  }
 }

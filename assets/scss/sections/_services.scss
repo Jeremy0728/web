@@ -1,10 +1,24 @@
+@use "../abstracts/mixins";
+@use "../abstracts/variables" as *;
+
 .ck-services {
-  background: var(--ck-dark);
-  padding: 100px 0;
+  background: $color-ink;
 }
 
 .ck-services__grid {
   align-items: start;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
+}
+
+@include mixins.breakpoint(max-desktop-narrow) {
+  .ck-services__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@include mixins.breakpoint(max-tablet) {
+  .ck-services__grid {
+    grid-template-columns: 1fr;
+  }
 }

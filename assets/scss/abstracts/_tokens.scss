@@ -1,21 +1,31 @@
-.creative-key {
-  --ck-blue: #101ec5;
-  --ck-blue-bright: #3847ff;
-  --ck-lime: #ccff00;
-  --ck-dark: #252525;
-  --ck-panel: #313131;
-  --ck-line: #494949;
-  --ck-white: #ffffff;
-  --ck-muted: #eeeeee;
-  --ck-text-muted: #646464;
-  --ck-soft: #f8f8f8;
-  --ck-max: 1340px;
-  --ck-gutter: clamp(20px, 5vw, 64px);
-  --ck-radius: 25px;
-  --ck-font-display: "Anton", Impact, sans-serif;
-  --ck-font-body: "Poppins", Arial, sans-serif;
-  background: var(--ck-dark);
-  color: var(--ck-white);
-  font-family: var(--ck-font-body);
-  overflow: hidden;
+:root {
+  /* layout */
+  --ck-layout-max: 1340px;
+  --ck-layout-gutter: clamp(20px, 5vw, 64px);
+
+  /* radius */
+  --ck-radius-pill: 999px;
+
+  /* space */
+  --ck-space-sm: 15px;
+  --ck-space-md: 20px;
+  --ck-space-lg: 30px;
+  --ck-space-xl: 40px;
+
+  /* layer */
+  --ck-layer-base: 1;
+  --ck-layer-media: 2;
+  --ck-layer-overlay: 4;
+  --ck-layer-content: 5;
+  --ck-layer-control: 6;
+
+  /* typography */
+  --ck-font-size-body: 16px;
+  --ck-font-size-label: 20px;
+  --ck-font-size-heading-sm: 32px;
+  --ck-font-weight-semibold: 600;
+  --ck-line-height-tight: 1;
+  --ck-line-height-label: 1.2;
+  --ck-line-height-copy: 1.56;
+  --ck-letter-spacing-wide: 2px;
 }

@@ -1,7 +1,23 @@
+@use "../abstracts/mixins";
+@use "../abstracts/variables" as *;
+
 .ck-service-ticker {
-  background: var(--ck-blue);
+  background: $color-accent-lime;
+  box-sizing: border-box;
+  height: 100%;
+  margin: -50px -10px 0;
   overflow: hidden;
-  padding: 22px 0 54px;
+  padding: 20px 0;
+  position: relative;
+  transform: rotate(2deg);
+  transform-origin: center;
+  transition:
+    background 0.3s,
+    border 0.3s,
+    border-radius 0.3s,
+    box-shadow 0.3s,
+    transform 0.4s;
+  z-index: var(--ck-layer-control);
 }
 
 .ck-service-ticker__track {
@@ -12,11 +28,26 @@
 }
 
 .ck-service-ticker__item {
-  color: var(--ck-lime);
-  font-family: var(--ck-font-display);
+  color: $color-ink;
+  font-family: $font-heading;
   font-size: clamp(52px, 5.5vw, 100px);
-  line-height: 1;
+  line-height: var(--ck-line-height-tight);
   padding-left: 48px;
   text-transform: uppercase;
   white-space: nowrap;
+}
+
+.ck-service-ticker__mark {
+  background: $color-ink;
+  display: inline-block;
+  height: 28px;
+  mask: url("assets/icons/star-of-life.svg") center / contain no-repeat;
+  width: 28px;
+}
+
+@include mixins.breakpoint(max-mobile) {
+  .ck-service-ticker__item {
+    font-size: 46px;
+    padding-left: 24px;
+  }
 }

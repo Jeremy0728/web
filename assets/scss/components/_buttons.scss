@@ -1,40 +1,70 @@
-@use "../abstracts/mixins";
+@use "../abstracts/variables" as *;
 
 .ck-button {
   align-items: center;
   border: 2px solid currentColor;
   display: inline-flex;
-  gap: 15px;
+  gap: var(--ck-space-sm);
   justify-content: center;
-  padding: 17px 27px;
+  padding: 15px 25px;
+  transition:
+    background-color 0.5s ease,
+    border-color 0.5s ease,
+    color 0.5s ease,
+    transform 0.5s ease;
 
   &__label {
-    font-family: var(--ck-font-display);
+    font-family: $font-heading;
     font-size: 16px;
-    letter-spacing: 2px;
+    letter-spacing: var(--ck-letter-spacing-wide);
     line-height: 20px;
     text-transform: uppercase;
   }
 
   &__icon {
-    @include mixins.arrow-icon;
+    background: currentColor;
+    display: inline-block;
+    height: 14px;
+    mask: url("assets/icons/chevron-circle-right.svg") center / contain no-repeat;
+    width: 14px;
   }
 
   &--light {
-    color: var(--ck-white);
+    color: $color-white;
+
+    &:hover,
+    &:focus-visible {
+      background: $color-accent-lime;
+      border-color: $color-accent-lime;
+      color: $color-ink;
+    }
   }
 
   &--lime {
-    color: var(--ck-lime);
+    border-color: $color-accent-lime;
+    color: $color-white;
+
+    &:hover,
+    &:focus-visible {
+      background: $color-accent-lime;
+      color: $color-ink;
+    }
   }
 
   &--blue {
-    color: var(--ck-blue);
+    border-color: $color-brand-blue;
+    color: $color-ink;
+
+    &:hover,
+    &:focus-visible {
+      background: $color-accent-lime;
+      border-color: $color-accent-lime;
+    }
   }
 
   &--solid {
-    background: var(--ck-lime);
-    border-color: var(--ck-lime);
-    color: var(--ck-dark);
+    background: $color-accent-lime;
+    border-color: $color-accent-lime;
+    color: $color-ink;
   }
 }

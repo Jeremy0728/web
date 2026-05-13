@@ -1,11 +1,15 @@
+@use "../abstracts/mixins";
+@use "../abstracts/variables" as *;
+
 .ck-partners {
-  padding: 0 0 100px;
+  background: $surface-pattern-soft;
+  color: $color-ink;
 }
 
 .ck-partners__panel {
   align-items: center;
-  background: var(--ck-panel);
-  border-radius: var(--ck-radius);
+  background: $color-surface-panel;
+  border-radius: 25px;
   display: grid;
   gap: 34px;
   grid-template-columns: repeat(8, 1fr);
@@ -18,4 +22,17 @@
   margin: auto;
   object-fit: contain;
   width: 96px;
+}
+
+@include mixins.breakpoint(max-desktop-narrow) {
+  .ck-partners__panel {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@include mixins.breakpoint(max-mobile) {
+  .ck-partners__panel {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 34px;
+  }
 }

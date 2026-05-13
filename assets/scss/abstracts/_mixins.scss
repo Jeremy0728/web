@@ -1,15 +1,38 @@
-@mixin cover-media {
-  height: 100%;
-  object-fit: cover;
-  width: 100%;
+@mixin breakpoint($point) {
+  @if $point == desktop-narrow {
+    @media (min-width: 1180px) {
+      @content;
+    }
+  } @else if $point == max-desktop-narrow {
+    @media (max-width: 1180px) {
+      @content;
+    }
+  } @else if $point == tablet {
+    @media (min-width: 860px) {
+      @content;
+    }
+  } @else if $point == max-tablet {
+    @media (max-width: 860px) {
+      @content;
+    }
+  } @else if $point == mobile {
+    @media (min-width: 560px) {
+      @content;
+    }
+  } @else if $point == max-mobile {
+    @media (max-width: 560px) {
+      @content;
+    }
+  } @else {
+    @error "Unknown breakpoint `#{$point}`.";
+  }
 }
 
-@mixin arrow-icon($size: 14px, $stroke-width: 2px) {
-  border-right: $stroke-width solid currentColor;
-  border-top: $stroke-width solid currentColor;
+@mixin arrow-icon($size: 14px) {
+  background: currentColor;
   content: "";
   display: inline-block;
   height: $size;
-  transform: rotate(45deg);
+  mask: url("assets/icons/arrow-up-right.png") center / contain no-repeat;
   width: $size;
 }

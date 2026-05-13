@@ -1,0 +1,55 @@
+.ck-animation {
+  transition-duration: 0.5s;
+  transition-property: transform;
+}
+
+.ck-animation--shrink {
+  &:active,
+  &:focus-visible,
+  &:hover {
+    transform: scale(0.9);
+  }
+}
+
+@keyframes ck-rotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.ck-animation--rotate {
+  animation: ck-rotate 18s linear infinite;
+}
+
+@keyframes ck-ripple-one {
+  70% {
+    box-shadow: 0 0 0 40px rgba(204, 255, 0, 0);
+  }
+
+  100% {
+    box-shadow: 0 0 0 0 rgba(204, 255, 0, 0);
+  }
+}
+
+.ck-ripple {
+  position: relative;
+}
+
+.ck-ripple::before,
+.ck-ripple::after {
+  animation: ck-ripple-one 3s infinite;
+  border-radius: 50%;
+  box-shadow: 0 0 0 0 rgba(204, 255, 0, 0.45);
+  content: "";
+  height: 100%;
+  left: 50%;
+  pointer-events: none;
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+}
+
+.ck-ripple::after {
+  animation-delay: 0.6s;
+}
